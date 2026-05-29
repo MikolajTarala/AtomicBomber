@@ -1,0 +1,16 @@
+debug/cgbullet.o
+debug/cbullet.o
+debug/cbomb.o
+debug/cgame.o
+debug/cgbomb.o
+debug/cggroundtarget.o
+debug/cgobject.o
+debug/cgplayer.o
+debug/cgroundtarget.o
+debug/cplayer.o
+debug/cmap.o
+debug/cobject.o
+debug/main.o
+debug/qrc_images.o
+debug/moc_cgame.o
+debug/moc_cmap.o

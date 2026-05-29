@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/new/images">
+        <file>antiair.png</file>
+        <file>bullet.png</file>
+        <file>bunker.png</file>
+        <file>car.png</file>
+        <file>enemy_plane.png</file>
+        <file>new_background.png</file>
+        <file>new_bomb.png</file>
+        <file>new_plane.png</file>
+        <file>tank.png</file>
+        <file>truck.png</file>
+    </qresource>
+</RCC>

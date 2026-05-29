@@ -1,0 +1,16 @@
+release/cgbullet.o
+release/cbullet.o
+release/cbomb.o
+release/cgame.o
+release/cgbomb.o
+release/cggroundtarget.o
+release/cgobject.o
+release/cgplayer.o
+release/cgroundtarget.o
+release/cplayer.o
+release/cmap.o
+release/cobject.o
+release/main.o
+release/qrc_images.o
+release/moc_cgame.o
+release/moc_cmap.o
